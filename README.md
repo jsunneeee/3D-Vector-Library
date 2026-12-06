@@ -1,16 +1,54 @@
+# 3D Vector Mathematics Library
 
-CSE 374 Materials is a repository with sample code for CSE 374.
+A lightweight C++ library implementing three-dimensional mathematical vectors with dynamic memory allocation, object-oriented design, and operator overloading.
 
-Welcome class of Spring 2026.
+## Features
 
-bash: contains example scripts
-ccode: contains C demo code, compile with gcc
-cppcode: contains C++ demo code, compile with g++
+- Three-dimensional vector representation
+- Dot product calculations
+- Scalar multiplication
+- Stream output formatting
+- Deep copying and copy assignment
+- Dynamic memory allocation and deallocation
+- C++ Rule of Three
+- Self-assignment protection
 
-hw3: source code and turn-in folder for HW3
-hw_test: source code and folder for HW4: testing a trie
-A3_debug_demo: folder with information and practice code for the oral assessment
+## Technologies
 
-cpplint.py: linter for c code, make executable and call with a source file as an argument
-.vimrc_example: an example vim preferences file (copy to ~/.vimrc)
-.emacs_example: an example emac preference file (copy to ~/.emacs)
+- C++11
+- G++
+- GNU Make
+- Linux
+- Git
+
+## Build and Run
+
+Compile the project:
+
+`make`
+
+Run the demonstration program:
+
+`./hwVec`
+
+Remove generated build files:
+
+`make clean`
+
+## Example Output
+
+Default vector: (0,0,0)
+
+Vector: (1,2,3)
+
+Dot product: (1,2,3) * (1,2,3) = 14
+
+Scalar multiplication: (3.1,-2.5,2.7) * 2 = (6.2,-5,5.4)
+
+## Technical Concepts
+
+This project demonstrates object-oriented programming, encapsulation, operator overloading, heap memory management, deep copying, and resource ownership in C++.
+
+## Academic Context
+
+Developed as part of CSE 374: Intermediate Programming Concepts and Tools at the University of Washington. The project uses course-provided starter materials.
